@@ -1,76 +1,44 @@
-# 📌 FEATURE: Geração Automática de Pull Request
+# 🔧 GIT FLOW COM IA
 
 ## 🎯 Objetivo
-Garantir que toda alteração realizada no projeto seja acompanhada por uma descrição completa de Pull Request (PR), permitindo rastreabilidade, revisão e entendimento das mudanças.
+Padronizar o fluxo de versionamento com suporte da IA, garantindo segurança e controle humano.
 
 ---
 
-## 📋 Regras Gerais
+## 🧩 Fluxo obrigatório
 
-- Toda modificação de código deve gerar uma descrição de PR
-- A descrição deve ser clara, objetiva e completa
-- O conteúdo deve ser gerado automaticamente com base nas alterações realizadas
+Para toda alteração, a IA deve:
 
----
-
-## 🧩 Estrutura Obrigatória do PR
-
-Toda PR deve conter obrigatoriamente:
-
-### 🏷️ Título
-- Deve resumir a alteração em uma frase clara
-- Deve seguir padrão: [FEATURE], [FIX], [REFACTOR], [SECURITY]
+1. Sugerir nome da branch
+2. Sugerir mensagens de commit
+3. Listar arquivos alterados
+4. Gerar descrição completa de PR
 
 ---
 
-### 📝 Descrição
+## ⚠️ Regra de Segurança
 
-Deve conter:
-
-1. **Contexto**
-    - O que motivou a mudança
-
-2. **O que foi feito**
-    - Lista detalhada das alterações realizadas
-
-3. **Arquivos afetados**
-    - Lista dos principais arquivos modificados
-
-4. **Impacto**
-    - O que muda no sistema
-    - Possíveis riscos
-
-5. **Como testar**
-    - Passos para validar a funcionalidade
+- A IA NÃO deve executar push automaticamente sem confirmação explícita
+- O desenvolvedor deve revisar antes do push
 
 ---
 
-## 🔐 Regras de Qualidade
+## 🚀 Ação assistida
 
-- Não omitir alterações relevantes
-- Não gerar descrições genéricas
-- Explicar decisões técnicas quando necessário
-- Garantir consistência com o SDD do projeto
+A IA deve gerar comandos prontos para execução:
 
----
+Exemplo:
 
-## ⚙️ Integração com Git
-
-- Toda alteração deve sugerir:
-    - Nome de branch
-    - Mensagem de commit
-    - Conteúdo do PR
+git checkout -b feature/user-auth  
+git add .  
+git commit -m "feat: add JWT authentication"  
+git push origin feature/user-auth
 
 ---
 
 ## 🎯 Instrução Final
 
-Sempre que modificar ou criar código:
+Sempre que finalizar uma alteração:
 
-- Gere automaticamente:
-    - Nome da branch
-    - Commit message
-    - Descrição completa de PR
-    - git push abrindo um pr para branch master
-
-- O conteúdo deve estar pronto para uso direto no GitHub
+- Gere os comandos git necessários
+- Aguarde confirmação antes de qualquer execução crítica
